@@ -35,7 +35,12 @@
         * Note the one or more "Redirect URL(s)"
     * There are two properly sized Home Assistant logos in the images/ folder which you can upload to Amazon for use with your skill. Upload both on the "Publishing Information" step of the process.
 8. Go back to Login with Amazon, select "Web Settings" under "Manage" for your security profile, and add each "Redirect URL" from the Lambda function as an "Allowed Return URL".
-8. Send a test event by running `make discover`, which will validate that haaska can communicate with your Home Assistant instance. Note that you must have the [AWS CLI](https://aws.amazon.com/cli/) and [jq](https://stedolan.github.io/jq/) installed. This should return a JSON listing the devices exposed through the HomeAssistant API.
+
+8.There are two options for testing.
+
+- Use the Lambda interface to test that Haaska can reach your service. Use the instructions listed in this issue: https://github.com/mike-grant/haaska/issues/14#issuecomment-362925908
+
+-  Send a test event by running `make discover`, which will validate that haaska can communicate with your Home Assistant instance. Note that you must have the [AWS CLI](https://aws.amazon.com/cli/) and [jq](https://stedolan.github.io/jq/) installed. This should return a JSON listing the devices exposed through the HomeAssistant API.
 
 ### Config Values
 
