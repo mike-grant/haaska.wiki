@@ -5,6 +5,7 @@
 * [[Setup]]
 * [[Usage]]
 * [[Customize]]
+* [[Testing Haaska]]
 
 ---
 
