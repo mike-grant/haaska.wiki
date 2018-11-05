@@ -1,7 +1,20 @@
 Welcome to the haaska wiki!
 
-**Before installing**, always check the [CHANGELOG](https://github.com/mike-grant/haaska/blob/master/CHANGELOG.md) for the most recent information regarding any changes.
+Installation may take some time, and involves several steps between Amazon and Home Assistant.
 
-Installation instructions to get started are available [here](https://github.com/mike-grant/haaska/wiki/Setup).
+Please see these steps, in order:
+1. [Before You Begin](Before-You-Begin)
+2. Downloading and Preparing Haaska
+3. Setting Up - Login With Amazon, Alexa Skills Kit, and AWS Lambda
+4. Testing Haaska
+5. Using Haaska
 
-Have documentation suggestions or setup questions? [Open an issue](https://github.com/mike-grant/haaska/issues/new).
+If you have trouble at any stage, please review this page:
+6. Troubleshooting
+
+
+---
+
+Need help with setup, or have a general question? [Make a new post on the HA Community](https://community.home-assistant.io/tags/c/third-party/haaska?u=anthonylavado), or check out [The Haaska Super Thread](https://community.home-assistant.io/t/the-haaska-super-thread/76994?u=anthonylavado).
+
+Have documentation suggestions or other technical questions? [Open an issue](https://github.com/mike-grant/haaska/issues/new).
