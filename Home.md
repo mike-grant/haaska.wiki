@@ -7,7 +7,7 @@ Please see these steps, in order:
 2. Downloading and Preparing Haaska
 3. Setting Up - Login With Amazon, Alexa Skills Kit, and AWS Lambda
 4. Testing Haaska
-5. Using Haaska
+5. Using Haaska / How Haaska Works
 
 If you have trouble at any stage, please review this page:
 6. Troubleshooting
