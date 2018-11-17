@@ -1,0 +1,53 @@
+# Downloading and Preparing for haaska
+
+There are two ways to download and prepare haaska. There is the **Simple Method** (_recommended_), and there is the Advanced Method.
+
+
+## Simple Method - **Recommended**
+
+Follow these steps:
+
+1. [Get haaska's Latest Release](https://github.com/mike-grant/haaska/releases)
+
+2. Add the following to your `configuration.yaml` file:
+
+```
+api:
+
+alexa:
+  smart_home:
+```
+
+4. Get a Long Lived Token. You can create one inside Home Assistant with these steps:
+    - Log in to your Home Assistant install
+    - Click on the letter inside the blue circle at the top left. This will take you to "Profile".
+    - Scroll down to "Long-Lived Access Tokens". Click `CREATE TOKEN`.
+    - For `Name?` enter `haaska`, and click `OK`.
+    - A token will appear. Please copy it to somewhere safe, like a text file in Notepad. We will need it later.
+
+
+3. That's it! Move on to the next section, [Setup](Setting-up-Haaska).
+
+
+## Advanced Method
+
+#### Getting Haaska
+If you would like to, you can [clone the repo](https://github.com/mike-grant/haaska.git), or download the [packaged ZIP](https://github.com/mike-grant/haaska/archive/master.zip).
+
+#### Pre-requisites to Building
+In order to move forward, you will need to have a local build environment using Python 3.6 or newer, and Pip. Installing these is beyond the scope of this guide, but you can locate most downloads here: https://www.python.org/downloads/.
+
+You will still require a Long Lived Token, which you can get with the instructions in Step 4 above.
+
+#### Edit config.json and Build
+
+In the `config/` directory, open config.json and update it. Below is a list of properties:
+
+
+
+| Key            | Example Value                            | Required? | Notes                                                                                             |
+|----------------|------------------------------------------|-----------|---------------------------------------------------------------------------------------------------|
+| `url`          | `https://homeassistant.example.com:8123` | **Yes**   | A valid URL for your Home Assistant/Hass.io instance.                                             |
+| `bearer_token` | `eyJ0eXA...`                             | **Yes**   | A Long Lived Token from your Home Assistant.                                                      |
+| `ssl_verify`   | `true`    or `false`                     | **Yes**   | Use to decide whether or not your SSL certificate will be checked. Defaults to `true`.            |
+| `debug`        | `false`                                  | No        | When enabled, the haaska log level will be set to debug. If not provided, this defaults to false. |

@@ -1,7 +1,7 @@
 ## Before You Begin
 
 
-Before you install and set up Haaska, there are some things you should set up and have ready. Without these, Amazon's Alexa Voice service and Haaska will not work.
+Before you install and set up haaska, there are some things you should set up and have ready. Without these, Amazon's Alexa Voice service and Haaska will not work.
 
 #### Version
 You must be running [Home Assistant 0.78](https://www.home-assistant.io/blog/2018/09/17/release-78/) or [newer](https://www.home-assistant.io/latest-release-notes/). Older versions are no longer compatible with this latest release.
