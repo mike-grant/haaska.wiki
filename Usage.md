@@ -38,5 +38,3 @@ DIM Commands | `<Position>` is a percentage or a number 1-10
 To see what Alexa thinks you said, you can see the command history under `Menu / Settings / History` in the [web](http://echo.amazon.com/#settings/dialogs) or mobile app.
 
 To view or remove devices that Alexa knows about, you can go to `Menu / Smart Home` in the [web](http://echo.amazon.com/#smart-home) or mobile app.
-
-(Thanks to [@dale3h](https://www.reddit.com/r/amazonecho/comments/4gaf05/discovery_a_lot_more_smart_home_action_phrases/) for originally discovering these!)
