@@ -1,9 +1,9 @@
 # Welcome to the haaska wiki!
 
 
-haaska, or the _Home Assistant Alexa Skill Adapter_, will help you link your Home Assistant (HASS) install to the Alexa Voice Service.
+haaska or the _Home Assistant Alexa Skill Adapter_, implements a bridge between the [Home Assistant Smart Home API](https://www.home-assistant.io/components/alexa/#smart-home) and the [Alexa Smart Home Skill API](https://developer.amazon.com/alexa/smart-home) from Amazon.
 
-This works by acting as a relay to connect voice commands to the built-in [HASS Smart Home API](https://www.home-assistant.io/components/alexa/#smart-home). 
+This provides voice control for a connected home managed by Home Assistant, through any Alexa-enabled device.
 
 ---
 
