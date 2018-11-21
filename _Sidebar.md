@@ -8,5 +8,3 @@
 * [[Testing Haaska]]
 
 ---
-
-[Get Help](https://github.com/mike-grant/haaska/issues/new)
