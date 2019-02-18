@@ -1,5 +1,3 @@
-# Downloading and Preparing for haaska
-
 There are two ways to download and prepare haaska. There is the **Simple Method** (_recommended_), and there is the Advanced Method.
 
 
