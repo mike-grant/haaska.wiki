@@ -1,6 +1,3 @@
-## Before You Begin
-
-
 Before you install and set up haaska, there are some things you should set up and have ready. Without these, Amazon's Alexa Voice service and haaska will not work.
 
 #### Version
