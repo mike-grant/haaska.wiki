@@ -1,10 +1,10 @@
-After setting up Haaska, you may find it useful to test the installation to make sure everything is working.
+After setting up haaska, you may find it useful to test the installation to make sure everything is working.
 
 ***
 
 **Using the Lambda console**
 
-Use the Lambda interface to test that Haaska can reach your service.
+Use the Lambda interface to test that haaska can reach your service.
 1. Log in to the [Lambda console](https://console.aws.amazon.com/lambda/home).
 2. Click on your "haaska" function.
 3. Click on the "Test" button at the top right of the page.
@@ -30,8 +30,9 @@ Use the Lambda interface to test that Haaska can reach your service.
 ```
 
 5. Click "Create", and your test should now be listed in the drop-down box beside the "Test" button.
-6. Click the "Test" button, and if the test succeeds, your Haaska function can communicate with your Home Assistant install.
+6. Click the "Test" button, and if the test succeeds, a green checkmark will appear. Congratulations! Your haaska function can communicate with your Home Assistant install.
 
+If there is a problem, and the test fails, please expand the "Details" section. Copy the contents of the result text box, and see our "[Need help?](https://github.com/mike-grant/haaska/wiki#need-help)" section.
 
 ***
 

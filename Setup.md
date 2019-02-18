@@ -36,7 +36,7 @@
     * There are two properly sized Home Assistant logos in the images/ folder which you can upload to Amazon for use with your skill. Upload both on the "Publishing Information" step of the process.
 8. Go back to Login with Amazon, select "Web Settings" under "Manage" for your security profile, and add each "Redirect URL" from the Lambda function as an "Allowed Return URL".
 
-8. There are two options for testing. Please see the "[[Testing Haaska]]" page for instructions.
+8. There are two options for testing. Please see the "[[Testing haaska]]" page for instructions.
 
 
 ### Config Values
