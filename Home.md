@@ -13,10 +13,11 @@ Please see these steps, in order:
 2. [Downloading and Preparing for haaska](Downloading-and-Preparing-haaska)
 3. [Setting up haaska -  Amazon and Config](Setting-up-haaska)
 4. [Testing haaska](Testing-haaska)
-5. Using haaska / How haaska Works - *Writing in progress.*
+5. Using haaska / How haaska Works - *In progress.*
 
 If you have trouble at any stage, please review this page:
-6. Troubleshooting - *Writing in progress. Please see "Need Help?" if there is an issue.*
+
+6. Troubleshooting - *In progress. Please see "Need Help?" if there is an issue.*
 
 
 ---
