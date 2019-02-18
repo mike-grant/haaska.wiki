@@ -1,5 +1,3 @@
-# Setting Up haaska
-
 Here's the long part. Please follow these steps _very carefully_.
 
 Please remember to review the previous steps, [Before You Begin](Before-You-Begin), and [Downloading and Preparing for haaska](Downloading-and-Preparing-haaska). **Without those completed, you will not be able to continue**.
