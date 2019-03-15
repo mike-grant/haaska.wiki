@@ -4,7 +4,7 @@ Before you install and set up haaska, there are some things you should set up an
 You must be running [Home Assistant 0.78](https://www.home-assistant.io/blog/2018/09/17/release-78/) or [newer](https://www.home-assistant.io/latest-release-notes/). Older versions are no longer compatible with this latest release.
 
 #### Port Forwarding
-You must have port forwarding set up for your Home Assistant install. While we can't provide instructions for every install, there are several guides available online. You can try [WikiHow](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router), or [PortForward.com](https://portforward.com). You will typically be forwarding **port 8123 or 443**. This is based on what port you use to access Home Assistant, such as `https:\\myhass:8123` or similar.
+You must have port forwarding set up for your Home Assistant install. While we can't provide instructions for every install, there are several guides available online. You can try [WikiHow](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router), or [PortForward.com](https://portforward.com). You will typically be forwarding **port 8123 or 443**. This is based on what port you use to access Home Assistant, such as `https://myhass:8123` or similar.
 
 #### HTTPS/SSL, and Dynamic DNS
 You must be using HTTPS/SSL. This is a requirement of Amazon, and cannot be skipped. There are several guides to do this with free services like Let's Encrypt. If your connection/Home Assistant install doesn't have a static IP to the internet (most installs won't), then you'll need to use a Dynamic DNS service.
