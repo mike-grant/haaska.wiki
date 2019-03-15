@@ -88,7 +88,7 @@ For example, I am located in Canada, and my Amazon Echo devices are set to "Engl
 
 ## Configure your haaska Function
 1. In the "Function code" section, you will see a list of files. Double click on "config.json".
-2. In the URL section, add your remote Home Assistant URL (e.g. `https:\\my-hass.example.com:8123`)
+2. In the URL section, add your remote Home Assistant URL (e.g. `https://my-hass.example.com:8123`)
 3. In the Bearer Token section, add your Long Lived Token that you saved earlier (e.g "amcb3i2248yfm...")
 4. Click "Save" at the top right.
 
